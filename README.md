@@ -93,3 +93,7 @@ uv run pytest
 
 The tests are offline: they build reports from a saved real run (`tests/fixtures/run-orb`) and
 synthetic data, and drive the pipeline with fake skills.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The day-trader skills it runs are a separate project under their own MIT license.

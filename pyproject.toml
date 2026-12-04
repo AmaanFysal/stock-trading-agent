@@ -2,6 +2,7 @@
 name = "brain"
 version = "0.1.0"
 description = "Day-trader skills as a research pipeline, reported as a PDF with charts"
+license = "MIT"
 authors = [
     { name = "AmaanFysal", email = "94856278+AmaanFysal@users.noreply.github.com" }
 ]
