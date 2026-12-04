@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "KLAC",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-04",
+  "status": "triggered",
+  "time": "12:00 PM",
+  "bar_start": "11:55",
+  "bar_index": 29,
+  "price": 147.84,
+  "level": 147.7,
+  "interval": "5m",
+  "opening_range": {
+    "high": 147.7,
+    "low": 145.2,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-04T17:25:53Z",
+  "reason": "the 11:55 bar closed above the range high"
+}

@@ -1,0 +1,501 @@
+{
+  "checked": "2026-12-04T17:25:50.454868+00:00",
+  "moves": [
+    {
+      "ticker": "ADI",
+      "price": 356.78,
+      "prev_close": 365.89,
+      "pct": -2.49,
+      "time": "2026-12-04T17:25:25+00:00",
+      "moving": false
+    },
+    {
+      "ticker": "AXON",
+      "price": 371.26,
+      "prev_close": 360.56,
+      "pct": 2.97,
+      "time": "2026-12-04T17:25:47+00:00",
+      "moving": false
+    },
+    {
+      "ticker": "BE",
+      "price": 218.71,
+      "prev_close": 227.18,
+      "pct": -3.73,
+      "time": "2026-12-04T17:25:44+00:00",
+      "moving": true
+    },
+    {
+      "ticker": "KLAC",
+      "price": 147.27,
+      "prev_close": 154.29,
+      "pct": -4.55,
+      "time": "2026-12-04T17:25:44+00:00",
+      "moving": true
+    }
+  ],
+  "items": [
+    {
+      "id": "rss:91f40ef0-23cf-382c-9745-f3879df453dd",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "BE",
+      "title": "Stock Market Today: Nasdaq Tumbles On OpenAI Revenue Fears; AI Stocks, Nvidia Get A Jolt (Live Coverage)",
+      "summary": "The Dow slipped and the Nasdaq dived as AI stocks sold off on OpenAI and Nvidia reports. Employment unexpectedly fell in November.",
+      "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "time": "2026-12-04T17:01:08+00:00",
+      "touches": [
+        "BE"
+      ],
+      "tags": [],
+      "new": false
+    },
+    {
+      "id": "rss:ab741ddd-753f-3629-a770-be733b57a690",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "BE",
+      "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today\u2019s Market",
+      "summary": "The AI trade takes a hit after The Wall Street Journal reports OpenAI is in danger of missing its internal fourth-quarter revenue targets.",
+      "link": "https://finance.yahoo.com/m/ab741ddd-753f-3629-a770-be733b57a690/nvidia%2C-microsoft%2C-oracle%2C.html?.tsrc=rss",
+      "time": "2026-12-04T16:46:00+00:00",
+      "touches": [
+        "BE"
+      ],
+      "tags": [],
+      "new": false
+    },
+    {
+      "id": "rss:ecda6095-0f6d-3194-87bb-f62b9fa3758a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AXON",
+      "title": "Can Axon Enterprise Stock Hit $540?",
+      "summary": "For questions about this article or underlying research, email help@trefis.com.",
+      "link": "https://www.trefis.com/stock/axon/articles/631337/can-axon-enterprise-stock-hit-540/2026-12-04?.tsrc=rss",
+      "time": "2026-12-04T16:37:32+00:00",
+      "touches": [
+        "AXON"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:7f289139-4fb3-38a7-8037-3f3a8166399a",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "ADI",
+      "title": "Energy Harvesting Systems Market Forecast to Grow from $0.73 Billion (2026) to $1.4 Billion by 2033, Profiling STMicroelectronics, Texas Instruments, Analog Devices, EnOcean & Other Key Players",
+      "summary": "Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Energy Harvesting Systems Market Insights, Competitive Landscape, and Market Forecast - 2033\" has been added to ResearchAndMarkets.com's offering. The global Energy Harvesting Systems Market is projected to expand steadily as industries prioritize sustainable, maintenance-free, and energy-efficient power solutions. Growing adoption across industrial automation, smart homes, and consumer electronics is positioning energy harvesting technology as an impor",
+      "link": "https://finance.yahoo.com/energy/articles/energy-harvesting-systems-market-forecast-163000466.html?.tsrc=rss",
+      "time": "2026-12-04T16:30:00+00:00",
+      "touches": [
+        "ADI"
+      ],
+      "tags": [
+        "earnings",
+        "capital"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:5d9b1855-55a8-39d8-affe-c87f5f9db15d",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "KLAC",
+      "title": "KLA (KLAC) Heads To UBS Conference, Is The Stock Cheap Or Expensive?",
+      "summary": "KLA (KLAC) heads into its UBS Global Technology and AI Conference appearance with investors watching how management frames AI driven demand, recent revenue records, and a share price that has fallen sharply since June. Over the past year, momentum around KLA has shifted more than once. The stock logged a 1-year total shareholder return of 28.38%, but its 90 day share price return declined 16.87%, even after a strong 7 day share price rebound of 14.97% into the UBS conference focus. Scan...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/kla-klac-heads-ubs-conference-161107741.html?.tsrc=rss",
+      "time": "2026-12-04T16:11:07+00:00",
+      "touches": [
+        "KLAC"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:8bd22260-aaf1-3f33-84d3-1894b00c25e1",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "BE",
+      "title": "Should You Buy BE as Growth Accelerates Despite a Premium Valuation?",
+      "summary": "BE's surging equipment sales and improving margins strengthen its growth case, but a premium valuation and dilution complicate the buying decision.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/buy-growth-accelerates-despite-premium-160800769.html?.tsrc=rss",
+      "time": "2026-12-04T16:08:00+00:00",
+      "touches": [
+        "BE"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:6e8183c0-80bb-3955-87ae-e8cdfbe7ec2c",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "ADI",
+      "title": "Are You Looking for a Top Momentum Pick? Why Analog Devices (ADI) is a Great Choice",
+      "summary": "Does Analog Devices (ADI) have what it takes to be a top stock pick for momentum investors? Let's find out.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/looking-top-momentum-pick-why-160002172.html?.tsrc=rss",
+      "time": "2026-12-04T16:00:02+00:00",
+      "touches": [
+        "ADI"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:ffe1ec47-7deb-302a-8c1e-29e58d359b08",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "ADI",
+      "title": "Power over Ethernet (PoE) Chipsets Market Forecast to Grow from $886.4 Million (2025) to $2.02 Billion by 2034, Profiling Texas Instruments, Analog Devices, Microchip, NXP & Other Key Players",
+      "summary": "Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Power Over Ethernet Chipsets Market Report by Type, Standard, Device Type, Application, End-Use Sector, and Region 2026-2034\" has been added to ResearchAndMarkets.com's offering. Global Power over Ethernet Chipsets Market to Reach USD 2.02 Billion by 2034 The 135-page report finds that the global power over ethernet (PoE) chipsets market reached USD 886.4 million in 2025 and is projected to attain USD 2.02 billion by 2034. According to the report, the m",
+      "link": "https://finance.yahoo.com/technology/articles/power-over-ethernet-poe-chipsets-154800624.html?.tsrc=rss",
+      "time": "2026-12-04T15:48:00+00:00",
+      "touches": [
+        "ADI"
+      ],
+      "tags": [
+        "earnings",
+        "capital"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:a147a67a-a9fe-3b78-b3a8-03413d5fcb34",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "KLAC",
+      "title": "SiTime (SITM) Up 33.1% Since Last Earnings Report: Can It Continue?",
+      "summary": "SiTime (SITM) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sitime-sitm-33-1-since-153013788.html?.tsrc=rss",
+      "time": "2026-12-04T15:30:13+00:00",
+      "touches": [
+        "KLAC"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:3fea2b04-90b1-3490-b368-faedc65fee57",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "BE",
+      "title": "BE Gains 14.5% in a Week as Power Demand Grows: Can the Rally Last?",
+      "summary": "BE's rally draws support from data-center demand and stronger earnings, but cash needs and a premium valuation put execution in focus.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/gains-14-5-week-power-152500519.html?.tsrc=rss",
+      "time": "2026-12-04T15:25:00+00:00",
+      "touches": [
+        "BE"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": false
+    },
+    {
+      "id": "rss:efed5da5-0a61-3c28-b0f3-42ca1bd67437",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "BE",
+      "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+      "summary": "OpenAI revenue reportedly is stalling, below the AI startup's internal targets, reviving concerns about artificial intelligence demand.",
+      "link": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html?.tsrc=rss",
+      "time": "2026-12-04T15:19:00+00:00",
+      "touches": [
+        "BE"
+      ],
+      "tags": [],
+      "new": false
+    },
+    {
+      "id": "rss:7552395b-ff04-30ec-9e47-3bac36d7881f",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "KLAC",
+      "title": "Applied Materials Sinks 6%, Lam Research Down 7% as OpenAI Revenue Shortfall Hits Chip Stocks",
+      "summary": "Key TakeawaysApplied Materials fell 6% today, along with Lam Research and KLA, after a report that OpenAI\u2019s annualized revenue stalled at about $50 billion in November. OpenAI is a few steps away from Applied\u2019s order book, but its computing commitments help pay for chipmakers\u2019 new fabs.",
+      "link": "https://www.tikr.com/blog/applied-materials-sinks-6-lam-research-down-7-as-openai-revenue-shortfall-hits-chip-stocks?ref=yahoofinance&tlnk=yf-261204-cw3vww9r&.tsrc=rss",
+      "time": "2026-12-04T15:08:54+00:00",
+      "touches": [
+        "KLAC"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:d906dc51-0649-3014-a738-b0f5d0fbae7d",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "BE",
+      "title": "Bloom Energy Falls 5% as OpenAI Revenue Report Revives AI Fears",
+      "summary": "Key TakeawaysBloom Energy fell 5% today after The Wall Street Journal reported OpenAI\u2019s revenue is running nearly 20% below its internal target. The drop gives back only part of Bloom\u2019s rally on SpaceX\u2019s fuel-cell plans.",
+      "link": "https://www.tikr.com/blog/bloom-energy-falls-5-as-openai-revenue-report-revives-ai-fears?ref=yahoofinance&tlnk=yf-261204-52gp5r56&.tsrc=rss",
+      "time": "2026-12-04T14:43:50+00:00",
+      "touches": [
+        "BE"
+      ],
+      "tags": [],
+      "new": false
+    },
+    {
+      "id": "rss:7c8d52fe-23a2-31bb-ade9-3357d090c872",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AXON",
+      "title": "Is Axon (AXON) a Buy as Wall Street Analysts Look Optimistic?",
+      "summary": "According to the average brokerage recommendation (ABR), one should invest in Axon (AXON). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/axon-axon-buy-wall-street-133004914.html?.tsrc=rss",
+      "time": "2026-12-04T13:30:04+00:00",
+      "touches": [
+        "AXON"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:bcc731a0-e87e-3b2a-9d0b-4418c7601223",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "KLAC",
+      "title": "Teradyne is Overvalued at 21.34X P/E: Should You Still Buy the Stock?",
+      "summary": "TER trades at a premium with a 21.34X forward P/E, but surging AI infrastructure demand and strong earnings growth could make its valuation worth a look.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/teradyne-overvalued-21-34x-p-132400163.html?.tsrc=rss",
+      "time": "2026-12-04T13:24:00+00:00",
+      "touches": [
+        "KLAC"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:4542cadf-3973-3e8a-8e58-34a7a40cf844",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "ADI",
+      "title": "The Case For Analog Devices Stock Rests On One Thing",
+      "summary": "If you own Analog Devices, you're counting on the best profit margin the chipmaker has earned since at least 2017. Part of it comes from a few markets where customers are buying well above their usual pace, and it isn't settled how much of that margin would stay if their buying slowed.",
+      "link": "https://www.trefis.com/stock/adi/articles/631413/the-case-for-analog-devices-stock-rests-on-one-thing/2026-12-04?.tsrc=rss",
+      "time": "2026-12-04T13:23:52+00:00",
+      "touches": [
+        "ADI"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:7e9ab598-10a2-35b3-8ff1-5ddf7fe4a3aa",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "BE",
+      "title": "Is Bloom Energy (BE) A Bargain Following Its $24b SpaceX Partnership?",
+      "summary": "Bloom Energy (BE) is back in the spotlight after announcing a US$24b partnership with SpaceX to supply 4.3 gigawatts of fuel cells for a new Starbase data center in Texas. The Bloom Energy share price has been volatile over the past year, with sharp swings both up and down. However, momentum has recently turned higher as the market focuses on large data center opportunities such as SpaceX\u2019s Starbase project. Scan other power players riding the same AI data center theme as Bloom Energy using...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-bargain-following-24b-131341546.html?.tsrc=rss",
+      "time": "2026-12-04T13:13:41+00:00",
+      "touches": [
+        "BE"
+      ],
+      "tags": [],
+      "new": false
+    },
+    {
+      "id": "rss:0f973bc9-7923-3be9-be73-778e688f7733",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "BE",
+      "title": "Why Has Bloom Energy Stock Gone Up?",
+      "summary": "Bloom Energy stock has more than doubled over the past year, rising about 122% to Thursday's close while the S&P 500 gained about 9%. Sales more than doubled, and a company that barely made money began earning a solid profit. If you own it or nearly bought it, the question is what really changed, and what did not.",
+      "link": "https://www.trefis.com/stock/be/articles/631370/why-has-bloom-energy-stock-gone-up/2026-12-04?.tsrc=rss",
+      "time": "2026-12-04T12:31:44+00:00",
+      "touches": [
+        "BE"
+      ],
+      "tags": [],
+      "new": false
+    },
+    {
+      "id": "rss:5edf5bd4-ca93-3968-9528-d69d1d043008",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "BE",
+      "title": "Bloom Energy Rose 38-Fold. Next Nvidia Or Super Micro?",
+      "summary": "Today's big story: What's Next With Nvidia Stock.",
+      "link": "https://www.trefis.com/stock/be/articles/631258/bloom-energy-rose-38-fold-next-nvidia-or-super-micro/2026-12-04?.tsrc=rss",
+      "time": "2026-12-04T11:13:17+00:00",
+      "touches": [
+        "BE"
+      ],
+      "tags": [],
+      "new": false
+    },
+    {
+      "id": "rss:16f5fa62-e7dd-3839-9b6f-054a59601c7e",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "BE",
+      "title": "Zacks Investment Ideas feature highlights: Bloom Energy, Tesla and SpaceX",
+      "summary": "BE's 4.3 GW SpaceX deal highlights its fuel-cell technology as AI data centers seek reliable on-site power amid growing grid bottlenecks.",
+      "link": "https://finance.yahoo.com/energy/articles/zacks-investment-ideas-feature-highlights-061400694.html?.tsrc=rss",
+      "time": "2026-12-04T06:14:00+00:00",
+      "touches": [
+        "BE"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": false
+    },
+    {
+      "id": "rss:2fb11117-3aaa-37f9-9f3c-e2e56f7bde31",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "BE",
+      "title": "5 Crowded Hedge Fund Stocks Targeted by Short Sellers",
+      "summary": "When hedge funds crowd into the same stock, they tend to defend it. That is what makes the trades in this list interesting. Each of these companies sits among the most widely held names in the hedge fund universe, and each also carries a short position of at least 5% of its float. Two well-funded [\u2026]",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-crowded-hedge-fund-stocks-220058025.html?.tsrc=rss",
+      "time": "2026-12-03T22:00:58+00:00",
+      "touches": [
+        "BE"
+      ],
+      "tags": [],
+      "new": false
+    },
+    {
+      "id": "rss:9760e2e1-bd5a-38a3-89d6-7874fa7279f0",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "KLAC",
+      "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
+      "summary": "Bank of America (BofA) analyst Vivek Arya sees no sign of a slowdown in the chip industry. In a recent note, the 5-star analyst said strong demand and large buyback plans will continue to support semiconductor stocks. He cited roughly $290 billion in combined buyback authorizations from Nvidia (NVDA), Micron (MU), and Lam Research (LRCX). He also pointed to steady demand at KLA (KLAC) and Texas Instruments (TXN). However, he said industry concerns are more focused on 2028, when infrastructure li",
+      "link": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html?.tsrc=rss",
+      "time": "2026-12-03T21:36:33+00:00",
+      "touches": [
+        "KLAC"
+      ],
+      "tags": [
+        "capital"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:c7995136-80db-30d0-9092-c6894994f385",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AXON",
+      "title": "Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026",
+      "summary": "Axon's software customers keep spending more, and its move into drones is a bet on a market it already serves. After the sell-off, the stock's valuation finally asks less of it.",
+      "link": "https://www.fool.com/investing/2026/12/03/stock-market-sell-off-1-unstoppable-s-and-p-500-stock-down-60-to-buy-before-the-end-of-2026/?.tsrc=rss",
+      "time": "2026-12-03T20:15:20+00:00",
+      "touches": [
+        "AXON"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:9a341b59-ded2-3a24-b2e0-0eb9f49765ed",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "KLAC",
+      "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
+      "summary": "Applied Materials' CEO told investors the public forecast isn't the number he's actually building around. Yet the stock slid with its peers, and its discount to Lam and KLA hints at something China restrictions alone can't explain.",
+      "link": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/?.tsrc=rss",
+      "time": "2026-12-03T19:42:41+00:00",
+      "touches": [
+        "KLAC"
+      ],
+      "tags": [
+        "earnings",
+        "people"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:d7f0567d-0c6a-3deb-af4f-e8e9d69ced7e",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "BE",
+      "title": "On-Site Power Demand Rises as Bloom Wins SpaceX Deal",
+      "summary": "Bloom Energy's solid-oxide fuel cells position it as the leading fast-deploying power option amid reports of a potential 4.3GW SpaceX data center plan in Texas and strong recent earnings beats.",
+      "link": "https://finance.yahoo.com/energy/articles/power-demand-rises-bloom-wins-181500062.html?.tsrc=rss",
+      "time": "2026-12-03T18:15:00+00:00",
+      "touches": [
+        "BE"
+      ],
+      "tags": [
+        "earnings",
+        "deal"
+      ],
+      "new": false
+    },
+    {
+      "id": "rss:63790052-84df-34be-8e95-d3e8fde0f73b",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "KLAC",
+      "title": "Can KLA Stock Jump 40%?",
+      "summary": "For questions about this article or underlying research, email help@trefis.com.",
+      "link": "https://www.trefis.com/stock/klac/articles/630933/can-kla-stock-jump-40-2/2026-12-03?.tsrc=rss",
+      "time": "2026-12-03T18:11:13+00:00",
+      "touches": [
+        "KLAC"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:6c8a29a3-d594-3997-9113-c3b0dee406de",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "KLAC",
+      "title": "Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment \u201cthe Key Segment\u201d",
+      "summary": "Key TakeawaysLam Research jumped 6% after Goldman Sachs forecast 40% chip equipment spending growth in 2026 and 2027. KLA and MKS rose too, and Applied Materials and ASML describe demand backing Goldman.",
+      "link": "https://www.tikr.com/blog/lam-research-soars-6-on-bullish-goldman-outlook-analyst-calls-chip-equipment-the-key-segment?ref=yahoofinance&tlnk=yf-261203-pjgv9834&.tsrc=rss",
+      "time": "2026-12-03T18:04:34+00:00",
+      "touches": [
+        "KLAC"
+      ],
+      "tags": [
+        "earnings"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:bf5068cd-2eb0-375f-a9b1-9a048c53ef05",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AXON",
+      "title": "Adobe Systems vs. Axon Enterprise: Which Stock Is a Better Buy for 2027?",
+      "summary": "Adobe's $7.3 billion in GAAP net income stands against Axon's 33.6% revenue surge, but the valuation gap may matter more than either figure.",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/03/adobe-systems-vs-axon-enterprise-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "time": "2026-12-03T18:01:01+00:00",
+      "touches": [
+        "AXON"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:15d93aca-542e-300c-b977-e59d71600b08",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "BE",
+      "title": "Elon Musk's Starbase power plan takes a twist as one stock soars",
+      "summary": "SpaceX first pitched gas turbines for its Texas data center campus. A new air permit filing points to a far bigger plan.",
+      "link": "https://www.thestreet.com/investing/bloom-energy-spacex-starbase-fuel-cells?.tsrc=rss",
+      "time": "2026-12-03T17:47:00+00:00",
+      "touches": [
+        "BE"
+      ],
+      "tags": [],
+      "new": false
+    }
+  ],
+  "notes": [
+    "SEC filings skipped: set sec_user_agent in trader/config.json or SEC_USER_AGENT (\"Your Name you@example.com\") to include them"
+  ]
+}
