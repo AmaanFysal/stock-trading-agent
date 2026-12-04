@@ -17,7 +17,7 @@ earnings last night, an offering, a downgrade, a sector selloff. This skill is t
 Claude reads the news and says, per ticker, whether it agrees with the simulation, conflicts with
 it, or changes what the simulation can say.
 
-Work from the project folder (`~/code/personal/stock-trading-agent`).
+Work from the folder this repo was cloned into (the one with `pyproject.toml` and `src/brain`).
 
 ## Steps
 
@@ -42,8 +42,9 @@ Work from the project folder (`~/code/personal/stock-trading-agent`).
    filing from the last 24 hours, each with a link. `congress_trades` lists every House member trade
    in the ticker disclosed in PTRs filed over the last 180 days (trader-pelosi), with the PDF link.
 
-   A run after the 3:30 PM entry cutoff is in daily mode, but a ticker whose opening-range breakout
-   fired today still gets the plan, the time machine and `actual_so_far`: it is a replay of today.
+   A daily-mode run (outside the ORB window, including after the entry cutoff) still gives a ticker
+   whose opening-range breakout fired today the plan, the time machine and `actual_so_far`: it is a
+   replay of today.
 
 3. **Read the stories that matter**, for each ticker:
    - Every SEC filing (`kind: filing`), especially those marked `important`.
@@ -91,8 +92,9 @@ Work from the project folder (`~/code/personal/stock-trading-agent`).
    - **`unclear`**: the news points both ways (a downgrade and a sector rally), or the stories that
      would decide it could not be read.
    - **`no_news`**: nothing in the last 24 hours touches the stock.
-   - **`no_simulation`**: the ticker has no time machine (a daily-mode run, or the entry never
-     triggered), so there are no odds to compare. Still write the summary, driver, flags,
+   - **`no_simulation`**: the ticker has no `time_machine` block (no breakout fired today, the
+     entry never triggered, or a stage failed), so there are no odds to compare. A daily-mode ticker
+     that has a `time_machine` block gets a normal label. Still write the summary, driver, flags,
      counterpoints and catalysts; leave `news_effect` empty.
 
    Guard against confirming the verdict:

@@ -74,7 +74,7 @@ def main(argv: list[str] | None = None) -> int:
             print(json.dumps(analysis.context(analysis.resolve(a.run_dir)), indent=2))
         else:
             _report(analysis.resolve(a.run_dir), not a.no_open)
-    except skills.SkillError as e:
+    except (skills.SkillError, FileNotFoundError) as e:
         print("Stopped: %s" % e, file=sys.stderr)
         return 1
     return 0

@@ -253,7 +253,8 @@ def run(root: Path, *, tickers: list[str], top: int = 5, symbols: str | None = N
     summary: dict = {
         "created_by": "stock-trading-agent", "started": ck.now, "date": ck.date, "mode": mode,
         "mode_reason": ck.why, "market_open": ck.open, "market_reason": ck.reason,
-        "skills_dir": str(skills.skills_dir()), "scan": None, "tickers": [], "notes": [],
+        "market_closes": ck.closes,
+        "skills_dir": str(skills.skills_dir(cwd=root)), "scan": None, "tickers": [], "notes": [],
     }
 
     if not (symbols or watchlist):

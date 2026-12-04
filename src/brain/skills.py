@@ -87,8 +87,9 @@ def skills_dir(home: Path | None = None, cwd: Path | None = None) -> Path:
     return (home or Path.home()) / ".claude" / "skills"
 
 
-def script(skill: str) -> Path:
-    path = skills_dir() / SCRIPTS[skill]
+def script(skill: str, cwd: Path | None = None) -> Path:
+    """The skill's script, looked up from `cwd` (the project folder, like `brain setup`)."""
+    path = skills_dir(cwd=cwd) / SCRIPTS[skill]
     if not path.is_file():
         raise SkillError(
             "%s not found at %s. Install the day-trader skill pack "
@@ -99,7 +100,7 @@ def script(skill: str) -> Path:
 
 
 def run(skill: str, args: list[str], cwd: Path, timeout: float = 900) -> Result:
-    cmd = [sys.executable, str(script(skill)), *args]
+    cmd = [sys.executable, str(script(skill, cwd)), *args]
     try:
         p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=timeout)
     except subprocess.TimeoutExpired:

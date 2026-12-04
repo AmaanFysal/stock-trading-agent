@@ -450,8 +450,8 @@ def _daily_doc(run_dir: Path, sym: str) -> dict | None:
     return doc
 
 
-def _key_numbers(daily: dict | None) -> list:
-    st = stats.daily(daily)
+def _key_numbers(daily: dict | None, closes: str | None = None) -> list:
+    st = stats.daily(daily, closes)
     if not st:
         return []
     return [_p("Key numbers (daily bars, %s)" % escape(daily.get("fetched_at", "")), "h3"),
@@ -534,7 +534,8 @@ def _congress(sym: str, run_dir: Path) -> list:
 
 
 def _context_sections(sym: str, run_dir: Path) -> list:
-    return _key_numbers(_daily_doc(run_dir, sym)) + _sec(sym, run_dir) + _congress(sym, run_dir)
+    closes = (_load(run_dir / "run.json") or {}).get("market_closes")   # 13:00 on an early close
+    return _key_numbers(_daily_doc(run_dir, sym), closes) + _sec(sym, run_dir) + _congress(sym, run_dir)
 
 
 def _ticker_daily(t: dict, run_dir: Path, names: dict, news: dict | None, an: dict | None = None) -> list:
@@ -549,8 +550,8 @@ def _ticker_daily(t: dict, run_dir: Path, names: dict, news: dict | None, an: di
                        _p("Daily setups: %s." % (", ".join(setups) if setups else "none matched"), "small")]
     if _load(run_dir / sym / "plan.json") and _load(run_dir / sym / "timemachine.json"):
         flow = _ticker_orb(t, run_dir, names, news, an, extra=daily_chart + _context_sections(sym, run_dir))
-        flow.insert(2, _p("Run after the 3:30 PM entry cutoff: this replays today's opening-range breakout. "
-                          "The actual outcome is in the bars, shown under Actual so far.", "small"))
+        flow.insert(2, _p("Daily-mode run: this replays today's opening-range breakout from its entry. "
+                          "What the bars after the entry show is under Actual so far.", "small"))
         return flow
     flow: list = [_p("%s &nbsp;<font size=10 color='#666666'>%s</font>" % (sym, escape(names.get(sym, ""))), "h2"),
                   _p("Picked: %s. %s" % (escape(t["why"]), ("Matched: %s." % ", ".join(setups)) if setups

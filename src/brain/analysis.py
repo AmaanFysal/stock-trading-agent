@@ -20,7 +20,7 @@ VS_SIM = {
     "not_comparable": "News changes what the simulation can say",
     "unclear": "News is mixed or could not be read",
     "no_news": "No news found",
-    "no_simulation": "No simulation to check against",   # daily mode, or no entry triggered
+    "no_simulation": "No simulation to check against",   # no time machine for this ticker
 }
 NEEDS_A_READ_SOURCE = {"aligned", "conflicts"}
 
@@ -51,7 +51,8 @@ def _load(path: Path) -> dict | None:
 def resolve(run_dir: str | Path, root: Path = Path(".")) -> Path:
     """'latest' means the newest folder in runs/."""
     if str(run_dir) == "latest":
-        runs = sorted(p for p in (root / "runs").iterdir() if (p / "run.json").exists())
+        base = root / "runs"
+        runs = sorted(p for p in base.iterdir() if (p / "run.json").exists()) if base.is_dir() else []
         if not runs:
             raise FileNotFoundError("no runs yet: run `uv run brain run` first")
         return runs[-1].resolve()
@@ -131,7 +132,7 @@ def context(run_dir: Path) -> dict:
         if act:
             rec["actual_so_far"] = {**act, "sentence": outcome.sentence(act)}
         daily = _load(run_dir / sym / "daily.json")
-        st = stats.daily(daily)
+        st = stats.daily(daily, run.get("market_closes"))
         if st:
             rec["key_numbers"] = {r[0]: "%s (%s)" % (r[1], r[2]) if r[2] else r[1] for r in stats.rows(st)}
         if cg is not None:

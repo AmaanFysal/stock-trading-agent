@@ -264,3 +264,22 @@ def test_sec_section_and_context(tmp_path):
     ctx = analysis.context(run_dir)["tickers"][0]
     assert ctx["sec"]["quarters"][0]["fiscal"] == "Q3 2026"
     assert "SEC numbers were not fetched" in text   # the other tickers have no sec.json
+
+
+def test_daily_stats_early_close_and_last_session():
+    from brain import stats
+    b = _daily_bars()
+    b["fetched_at"] = b["bars"][-1]["t"] + " 14:30 ET"
+    assert stats.daily(b)["partial"]                      # a normal day: still open at 2:30 PM
+    assert not stats.daily(b, "13:00")["partial"]         # a 1 PM early close: the session is over
+    b["fetched_at"] = "2099-01-03 10:00 ET"               # a weekend or pre-market run
+    labels = [r[0] for r in stats.rows(stats.daily(b))]
+    assert "Range last session" in labels and "Volume last session" in labels
+
+
+def test_resolve_latest_without_a_runs_folder(tmp_path):
+    import pytest
+
+    from brain import analysis
+    with pytest.raises(FileNotFoundError, match="no runs yet"):
+        analysis.resolve("latest", tmp_path)

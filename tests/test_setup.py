@@ -56,3 +56,10 @@ def test_congress_needs_pdftotext(tmp_path, monkeypatch):
     monkeypatch.setattr(congress, "has_pdftotext", lambda: False)
     with pytest.raises(skills.SkillError, match="pdftotext"):
         congress.scan(tmp_path, ["BE"], "2026-12-04", log=lambda *_: None)
+
+
+def test_skills_are_found_from_the_project_folder(tmp_path, monkeypatch):
+    monkeypatch.setattr(skills.Path, "home", lambda: tmp_path / "home")
+    proj = tmp_path / "proj"
+    _pack(proj / ".claude/skills")
+    assert skills.script("scanner", proj) == proj / ".claude/skills" / skills.SCRIPTS["scanner"]
