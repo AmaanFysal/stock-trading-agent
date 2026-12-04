@@ -1,7 +1,12 @@
 """Run the day-trader skill scripts as subprocesses.
 
 The skills are never imported, copied or edited: updating the pack stays a
-`git pull`. Their folder is ~/.claude/skills unless TRADER_SKILLS says otherwise.
+`git pull` or a plugin update. `skills_dir()` finds them, first match wins:
+
+    1. TRADER_SKILLS (a folder that holds trader-scanner/ and the rest)
+    2. .claude/skills in the current folder (installed into the project)
+    3. ~/.claude/skills (copied in, or installed by pasting the repo link into Claude)
+    4. ~/.claude/plugins (installed with /plugin install), the newest copy
 """
 
 from __future__ import annotations
@@ -43,15 +48,52 @@ class Result:
         return "exit code %d with no output" % self.code
 
 
-def skills_dir() -> Path:
-    return Path(os.environ.get("TRADER_SKILLS", "~/.claude/skills")).expanduser()
+MARKER = Path("trader-scanner") / "scan.py"
+PLUGIN_DEPTH = 5      # plugins/cache/<marketplace>/<plugin>/<version>/[skills/]trader-scanner
+
+
+def candidates(home: Path | None = None, cwd: Path | None = None) -> list[tuple[str, Path]]:
+    """Every place the skill pack could be, in the order `skills_dir` tries them."""
+    home = home or Path.home()
+    cwd = cwd or Path.cwd()
+    out: list[tuple[str, Path]] = []
+    if os.environ.get("TRADER_SKILLS"):
+        out.append(("TRADER_SKILLS", Path(os.environ["TRADER_SKILLS"]).expanduser()))
+    out.append(("project .claude/skills", cwd / ".claude" / "skills"))
+    out.append(("~/.claude/skills", home / ".claude" / "skills"))
+    plugins = home / ".claude" / "plugins"
+    found = []
+    for base in (plugins / "cache", plugins / "marketplaces"):
+        if not base.is_dir():
+            continue
+        for dirpath, dirnames, _ in os.walk(base):
+            depth = len(Path(dirpath).relative_to(base).parts)
+            if (Path(dirpath) / MARKER).is_file():
+                found.append(Path(dirpath))
+                dirnames[:] = []
+            elif depth >= PLUGIN_DEPTH:
+                dirnames[:] = []
+    found.sort(key=lambda d: (d / MARKER).stat().st_mtime, reverse=True)
+    out += [("plugin", d) for d in found]
+    return out
+
+
+def skills_dir(home: Path | None = None, cwd: Path | None = None) -> Path:
+    """The first candidate that holds the skill pack; ~/.claude/skills when none does, so the
+    error names the usual place."""
+    for _, d in candidates(home, cwd):
+        if (d / MARKER).is_file():
+            return d
+    return (home or Path.home()) / ".claude" / "skills"
 
 
 def script(skill: str) -> Path:
     path = skills_dir() / SCRIPTS[skill]
     if not path.is_file():
         raise SkillError(
-            "%s not found at %s. Install the day-trader skill pack or set TRADER_SKILLS." % (skill, path)
+            "%s not found at %s. Install the day-trader skill pack "
+            "(https://github.com/Jakeschincariol/day-trader-skill) or set TRADER_SKILLS; "
+            "`uv run brain setup` checks everything." % (skill, path)
         )
     return path
 

@@ -13,6 +13,7 @@ needs a person to accept its terms first).
 from __future__ import annotations
 
 import json
+import shutil
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
@@ -65,8 +66,14 @@ def _read(root: Path, f: dict) -> dict:
     return rec
 
 
+def has_pdftotext() -> bool:
+    return shutil.which("pdftotext") is not None
+
+
 def scan(root: Path, tickers: list[str], today: str, log: Log = print, days: int = WINDOW_DAYS) -> dict:
     """Every House PTR filed in the last `days` days, read (cached), filtered to `tickers`."""
+    if not has_pdftotext():   # without it every PTR reads as empty, and would be cached so
+        raise skills.SkillError("pdftotext is not installed (brew install poppler); Congress trades skipped")
     since = (date.fromisoformat(today) - timedelta(days=days)).isoformat()
     years = sorted({int(since[:4]), int(today[:4])})
     filings = _index(root, since, years)

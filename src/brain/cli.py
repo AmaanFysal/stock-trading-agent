@@ -46,11 +46,18 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("run_dir", help="a runs/<stamp> folder, or 'latest'")
     p.add_argument("--no-open", action="store_true")
 
+    s = sub.add_parser("setup", help="check the skills, pdftotext and SEC User-Agent; say what is missing")
+    s.add_argument("--sec-user-agent", help='write "Your Name you@example.com" to trader/config.json')
+    s.add_argument("--root", default=".", help="project folder (default .)")
+
     c = sub.add_parser("context", help="print a run's facts and news as JSON (for the news check)")
     c.add_argument("run_dir", nargs="?", default="latest", help="a runs/<stamp> folder, or 'latest' (default)")
 
     a = ap.parse_args(argv)
     try:
+        if a.cmd == "setup":
+            from . import setup
+            return setup.main(Path(a.root).resolve(), a.sec_user_agent)
         if a.cmd == "run":
             tickers = [t for t in a.tickers.split(",") if t.strip()]
             names = [n.strip().upper() for arg in a.names for n in arg.split(",") if n.strip()]

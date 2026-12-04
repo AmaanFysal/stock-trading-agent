@@ -21,6 +21,10 @@ Work from the project folder (`~/code/personal/stock-trading-agent`).
 
 ## Steps
 
+0. **If a run stops on a missing skill, `pdftotext` or the SEC User-Agent**, run
+   `uv run brain setup`: it names what is missing and the fix (the README's Install section has
+   the steps). Missing optional items only skip their sections.
+
 1. **Run the brain**, unless the arguments name an existing run (`latest` or `runs/<stamp>`):
    ```bash
    uv run brain run --no-open $ARGUMENTS

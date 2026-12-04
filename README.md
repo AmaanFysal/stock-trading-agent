@@ -10,14 +10,45 @@ It does research only: nothing is sized, risk-checked or placed, and nothing in 
 Built on [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill)
 (MIT). The skills are not copied here: the brain runs them from `~/.claude/skills`.
 
-## Requirements
+## Install
 
-- [uv](https://docs.astral.sh/uv/) and Python 3.13
-- The day-trader skills installed in `~/.claude/skills` (or set `TRADER_SKILLS=/path/to/skills`)
-- `pdftotext` from poppler, to read Congress disclosures (`brew install poppler`)
-- For SEC data: `"sec_user_agent": "Your Name you@example.com"` in `trader/config.json`
-  (the SEC requires a name and email in the User-Agent)
-- [Claude Code](https://claude.com/claude-code), for the news check
+Paste this into Claude Code:
+
+```
+https://github.com/AmaanFysal/stock-trading-agent
+
+set this up
+```
+
+Claude follows the setup steps below. The only thing it asks you for is a name and email for the
+SEC, which requires one from every client.
+
+### Setup steps (for Claude, or by hand)
+
+1. **uv**: if `uv --version` fails, install it: `curl -LsSf https://astral.sh/uv/install.sh | sh`
+   (or `brew install uv`).
+2. **The day-trader skills**, if `~/.claude/skills/trader-scanner` does not exist:
+   ```bash
+   git clone https://github.com/Jakeschincariol/day-trader-skill.git /tmp/day-trader-skill
+   mkdir -p ~/.claude/skills && cp -r /tmp/day-trader-skill/trader-* ~/.claude/skills/
+   ```
+   Installed as a plugin (`/plugin install day-trader-skill@day-trader-skill`) also works: the
+   brain finds the skills in the plugin folder.
+3. **This repo**:
+   ```bash
+   git clone https://github.com/AmaanFysal/stock-trading-agent.git
+   cd stock-trading-agent && uv sync
+   ```
+4. **pdftotext**, for Congress trades: `brew install poppler` (macOS) or
+   `sudo apt install poppler-utils` (Linux). Optional: without it that section is skipped.
+5. **SEC User-Agent**, for SEC filings and reported numbers. Ask the user for their name and email,
+   then: `uv run brain setup --sec-user-agent "Their Name their@email.com"`. Optional: without it
+   those sections are skipped. It is saved in `trader/config.json`, which git ignores.
+6. **Check**: `uv run brain setup` prints OK, MISSING or OPTIONAL per item with the fix, and
+   "Ready." when a run can start.
+7. **Use it**: open Claude Code in the `stock-trading-agent` folder (the `/brain-report` skill
+   lives in the project) and run `/brain-report BE`, or `uv run brain run BE` for the PDF without
+   the news check.
 
 ## Run
 

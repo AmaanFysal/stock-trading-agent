@@ -34,6 +34,7 @@ def _fake(calls):
 def test_scan_filters_by_ticker_and_caches(tmp_path, monkeypatch):
     calls = []
     monkeypatch.setattr(skills, "run", _fake(calls))
+    monkeypatch.setattr(congress, "has_pdftotext", lambda: True)
     d = congress.scan(tmp_path, ["be", "TSLA"], "2026-12-04", log=lambda *_: None)
     assert d["filings"] == 2 and len(d["unread"]) == 1                    # the paper filing
     assert [t["description"] for t in d["trades"]["BE"]] == ["Purchased 10,000 shares."]
@@ -45,6 +46,7 @@ def test_scan_filters_by_ticker_and_caches(tmp_path, monkeypatch):
 
 def test_report_shows_congress_trades(tmp_path, monkeypatch):
     monkeypatch.setattr(skills, "run", _fake([]))
+    monkeypatch.setattr(congress, "has_pdftotext", lambda: True)
     run_dir = tmp_path / "runs" / "run"
     shutil.copytree(FIXTURE, run_dir)
     (run_dir / "congress.json").write_text(json.dumps(congress.scan(tmp_path, ["BE", "KLAC"], "2026-12-04",
